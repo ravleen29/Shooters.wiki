@@ -11,6 +11,7 @@ The game is designed to be platform a game in which the player shoots to kill en
 # UML design 
 Activity diagram: 
 
+![Untitled](https://github.com/ravleen29/Shooters/assets/114485306/713a465e-ab85-4098-846f-b752787a994b)
 
 # Screen Shots
 1. Test 01
