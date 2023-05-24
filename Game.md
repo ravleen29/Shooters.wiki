@@ -22,8 +22,8 @@ Activity diagram:
 
 # Feature testing 
   1. Black Box Testing
+<img width="591" alt="2023-05-24 (3)" src="https://github.com/ravleen29/Shooters/assets/114485306/3595a0d2-9570-4253-8bca-7610672faf76">
 
-  2. Invalid black Box 
 
 # Evaluation
  1. The health bar does not reduce, issue with the code.
